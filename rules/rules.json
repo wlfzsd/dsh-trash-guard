@@ -49,7 +49,7 @@
   "launchAllow": [
     {
       "path": "E:\\claude综合\\mmtls微信解密\\截流软件\\web_screen\\screen_server.py",
-      "sha256": "378a7f2d1fefe942d08feab04b39341e49083ac5047693a33eb9d9491b406d5e",
+      "sha256": "8509f769acfbbd592f16a5c640d844095dbb636ff0900314ff9849ad85e271ef",
       "reason": "WEB筛选本地服务启动入口；正文 os.remove(tmp) 只清导出临时文件（2026-11-25 用户授权自决）"
     },
     {
