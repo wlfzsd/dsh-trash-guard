@@ -49,17 +49,17 @@
   "launchAllow": [
     {
       "path": "E:\\claude综合\\mmtls微信解密\\截流软件\\web_screen\\screen_server.py",
-      "sha256": "8509f769acfbbd592f16a5c640d844095dbb636ff0900314ff9849ad85e271ef",
+      "sha256": "297ece8eedfc10730d03a681850652b7d9b8bbbe59409bafd381fef227e33d72",
       "reason": "WEB筛选本地服务启动入口；正文 os.remove(tmp) 只清导出临时文件（2026-11-25 用户授权自决）"
     },
     {
       "path": "E:\\claude综合\\mmtls微信解密\\截流软件\\ui\\tab_keyword.py",
-      "sha256": "87970b77eb10f70b5c89dcaf07663602716f9ec089ed673a90b5ae84d3ac2cbe",
+      "sha256": "1b5471eb1aea0c50037e1c1791e835cf3763969dbb17d60b8ed9276e48f50068",
       "reason": "关键词采集 Tab 启动入口；正文 os.remove(p) 只清临时文件（2026-11-25 用户授权自决）"
     },
     {
       "path": "E:\\claude综合\\mmtls微信解密\\截流软件\\tools\\shop_scan_net.py",
-      "sha256": "9c0cb98bea70ae0458bbea640fd5e2740a87b0c635bdc1ab6532ee3ff8ff3e02",
+      "sha256": "6b368f03de5325c71265c5fb8448f88837bbaa805f5d781bc956a7f497da70be",
       "reason": "店铺网络线扫描 CLI 启动入口；正文 shutil.rmtree(_LOCAL_TMP) 与 os.remove(CACHE) 只清临时/缓存（2026-11-27 夜间复盘裁决）"
     }
   ],
