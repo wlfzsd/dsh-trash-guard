@@ -59,8 +59,13 @@
     },
     {
       "path": "E:\\claude综合\\mmtls微信解密\\截流软件\\tools\\shop_scan_net.py",
-      "sha256": "6b368f03de5325c71265c5fb8448f88837bbaa805f5d781bc956a7f497da70be",
+      "sha256": "e2fa31975598340ec3cc0d74037afdab6396ec2299394dbb5e21f22430cd92ab",
       "reason": "店铺网络线扫描 CLI 启动入口；正文 shutil.rmtree(_LOCAL_TMP) 与 os.remove(CACHE) 只清临时/缓存（2026-11-27 夜间复盘裁决）"
+    },
+    {
+      "path": "E:\\claude综合\\mmtls微信解密\\截流软件\\tools\\detail_api.py",
+      "sha256": "d1715535299277d3d319cffc5b03a6606a9b68d374b012bb8dd98b721e8a0faf",
+      "reason": "详情采集 CLI 启动入口；正文 os.remove 仅按 mtime 保留最近 50 份自建留证（logs/last、匹配自身后缀、绝不 glob 其他文件，见 :1049-1071）"
     }
   ],
   "command": [
