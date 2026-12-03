@@ -49,7 +49,7 @@
   "launchAllow": [
     {
       "path": "E:\\claude综合\\mmtls微信解密\\截流软件\\web_screen\\screen_server.py",
-      "sha256": "297ece8eedfc10730d03a681850652b7d9b8bbbe59409bafd381fef227e33d72",
+      "sha256": "85918c42049f149719791a7ef6fcaad0c0f622851f5c22d76a02cda9c6cc2d60",
       "reason": "WEB筛选本地服务启动入口；正文 os.remove(tmp) 只清导出临时文件（2026-11-25 用户授权自决）"
     },
     {
@@ -59,12 +59,12 @@
     },
     {
       "path": "E:\\claude综合\\mmtls微信解密\\截流软件\\tools\\shop_scan_net.py",
-      "sha256": "e2fa31975598340ec3cc0d74037afdab6396ec2299394dbb5e21f22430cd92ab",
+      "sha256": "ed6be203ea5bfbd45d023be1e628746ead8c7a86a21d0652e3b6833dfa7b03a8",
       "reason": "店铺网络线扫描 CLI 启动入口；正文 shutil.rmtree(_LOCAL_TMP) 与 os.remove(CACHE) 只清临时/缓存（2026-11-27 夜间复盘裁决）"
     },
     {
       "path": "E:\\claude综合\\mmtls微信解密\\截流软件\\tools\\detail_api.py",
-      "sha256": "d1715535299277d3d319cffc5b03a6606a9b68d374b012bb8dd98b721e8a0faf",
+      "sha256": "9c7415fd98ff7a222ffdd9b35e7e03e3e41765f1b95678ebde752c9f983bed1f",
       "reason": "详情采集 CLI 启动入口；正文 os.remove 仅按 mtime 保留最近 50 份自建留证（logs/last、匹配自身后缀、绝不 glob 其他文件，见 :1049-1071）"
     }
   ],
